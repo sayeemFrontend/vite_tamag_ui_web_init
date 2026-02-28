@@ -1,6 +1,6 @@
 import { Navigate } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
-import { ProtectedRouteProps } from '@/types/route.types';
+import type { ProtectedRouteProps } from '@/types/route.types';
 
 export const ProtectedRoute = ({ allowedRoles, children }: ProtectedRouteProps) => {
   const { user, isAuthenticated } = useAuth();
